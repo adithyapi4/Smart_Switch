@@ -4,7 +4,7 @@ A mains switch built around the ESP32-WROOM-32, designed to be controlled over W
 
 **Status:** hardware design only (rev 1.0). The board has not yet been fabricated or tested, and the firmware is not written.
 
-> **Warning: this board carries 220 V AC, which can kill.** The design has not been verified or certified. Review it, including mains clearance and creepage, before building, and have a qualified person check any mains wiring. Never program or probe the board while it is connected to mains.
+> **Warning: this board carries 220 V AC, which can be fatal.** The design has not been verified or certified. Review it, including mains clearance and creepage, before building, and have a qualified person check any mains wiring. Never program or probe the board while it is connected to mains.
 
 ## Hardware
 
@@ -37,7 +37,7 @@ SW1 is BOOT and SW2 is EN (reset).
 
 ## Schematic
 
-![Schematic](docs/schematic.png)
+![Schematic](docs/Schematic.png)
 
 ## Repository layout
 

@@ -1,0 +1,13 @@
+# KiCad local and generated files
+*.kicad_prl
+fp-info-cache
+*-backups/
+_autosave-*
+*.lck
+*.bak
+
+# Firmware build output and secrets
+firmware/**/build/
+firmware/**/.pio/
+firmware/**/sdkconfig.old
+firmware/**/secrets.h

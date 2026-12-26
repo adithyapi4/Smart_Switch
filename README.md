@@ -45,7 +45,7 @@ SW1 is BOOT and SW2 is EN (reset).
 |--------|----------|
 | `hardware/` | KiCad project, schematic and board (open `MBR_Smart_Switch.kicad_pro`) |
 | `fabrication/` | Gerber and drill files (16 January 2026) |
-| `docs/` | Schematic as PDF and image |
+| `docs/` | Schematic, PCB and Simulation |
 | `firmware/` | ESP32 firmware (not started) |
 
 ## To check before ordering
